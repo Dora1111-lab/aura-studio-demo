@@ -372,8 +372,17 @@ p {
 
 @media (max-width: 600px) {
   .nav-links {
-    gap: 12px;
-    font-size: 0.85rem;
+    gap: 8px;
+    font-size: 0.78rem;
+  }
+
+  .nav-links a {
+    white-space: nowrap;
+  }
+
+  .btn-sm {
+    padding: 7px 11px;
+    font-size: 0.76rem;
   }
 
   .section {
